@@ -1,0 +1,40 @@
+body {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+#grid {
+  width: 362px;
+  height: 642px;
+
+  display: grid;
+}
+
+button {
+  border: none;
+  background-color: rgb(11, 65, 131);
+  color: rgb(235, 232, 226);
+  font-size: 1.1rem;
+  border-radius: 8px;
+  padding: 1rem 1.1rem;
+}
+
+button:hover {
+  background-color: rgba(97, 126, 162, 0.926);
+}
+
+input[type="file"]::file-selector-button {
+  padding: 1rem 1.1rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #4CAF50;
+  color: white;
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+
+input[type="file"]::file-selector-button:hover {
+  background-color: #45a049;
+}
